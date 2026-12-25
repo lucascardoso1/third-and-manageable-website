@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[887,[],"ViewportBoundary"]
+3:I[887,[],"MetadataBoundary"]
+4:"$Sreact.suspense"
+5:I[214,[],"IconMark"]
+0:{"buildId":"lnpFTK_8agEJAndrJBM5g","rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Third & Manageable | Athlete Wellness & Transition Platform"}],["$","meta","1",{"name":"description","content":"Help athletes translate discipline into direction. A wellness and transition platform for athletes moving into the next phase of their lives."}],["$","link","2",{"rel":"shortcut icon","href":"/third-and-manageable-website/icon.png"}],["$","link","3",{"rel":"icon","href":"/third-and-manageable-website/icon.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/third-and-manageable-website/apple-icon.png"}],["$","$L5","5",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"loading":null,"isPartial":false}
